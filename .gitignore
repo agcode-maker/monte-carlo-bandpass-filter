@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# LTspice generated files
+simulation_runs/
+*.raw
+*.op.raw
+*.log
+*.bak
+
+# Exclude redundant exported netlist
+/bandpass mfb schematic.net
+
+# OS files
+.DS_Store
+Thumbs.db
