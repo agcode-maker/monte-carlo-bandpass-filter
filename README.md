@@ -180,11 +180,11 @@ The LTspice executable path may need configuration in `step3\_simulate.py` depen
 
 
 
-\- Akarsh Garg (25116005, ECE, 2Y)
+\- Akarsh Garg (25116005, ECE 2Y)
 
-\- Drishya
+\- Drishya (25115053, EE 2Y)
 
-\- Kavya
+\- Kavya (25116053, ECE 2Y)
 
 
 
