@@ -1,0 +1,59 @@
+MONTE CARLO TOLERANCE ANALYSIS REPORT
+=======================================================
+Total simulations: 1000
+Distribution: Uniform
+Component tolerance: +/- 5%
+Random seed: 42
+Successful measurements: 1000
+
+STATISTICAL RESULTS
+=======================================================
+
+Centre Frequency (Hz)
+Nominal value       : 1000.000000
+Mean                : 1000.235750
+Standard deviation  : 27.776017
+Minimum             : 924.500000
+Maximum             : 1082.750000
+Median              : 1000.250000
+Relative std dev   : 2.777%
+5th percentile     : 955.962500
+95th percentile    : 1047.537500
+
+Bandwidth (Hz)
+Nominal value       : 200.000000
+Mean                : 200.019378
+Standard deviation  : 6.919242
+Minimum             : 183.266740
+Maximum             : 218.576024
+Median              : 199.625127
+Relative std dev   : 3.459%
+5th percentile     : 189.399253
+95th percentile    : 212.011124
+
+Peak Gain (dB)
+Nominal value       : 6.020600
+Mean                : 6.017933
+Standard deviation  : 0.391127
+Minimum             : 4.909094
+Maximum             : 7.102302
+Median              : 6.024906
+Mean gain (V/V)     : 2.001411
+Std dev gain (V/V) : 0.090061
+Relative std dev   : 4.500%
+5th percentile     : 5.377506
+95th percentile    : 6.664750
+
+
+COMPONENT-RESULT CORRELATIONS
+=======================================================
+     f0_Hz  bandwidth_Hz  peak_gain_dB
+R1  0.0073        0.0229       -0.6278
+R2 -0.4823        0.0078        0.0126
+R3 -0.5081       -0.8179        0.6291
+C1 -0.4875       -0.3880        0.3254
+C2 -0.4839       -0.3983       -0.3033
+
+Note: Correlations indicate linear association, not causation.
+
+Acceptance yield not calculated: project-specific acceptance limits have not been supplied.
