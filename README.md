@@ -89,9 +89,9 @@ The LTspice executable path may need configuration in `step3_simulate.py` depend
 
 ## Team
 
-- Akarsh Garg (ECE, 2nd Year)
-- Drishya (EE, 2nd Year)
-- Kavya (ECE, 2nd Year)
+- Akarsh Garg (ECE, 2nd Year, 25116005)
+- Drishya (EE, 2nd Year, 25115053)
+- Kavya (ECE, 2nd Year, 25116053)
 
 ---
 
